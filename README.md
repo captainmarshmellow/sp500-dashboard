@@ -83,9 +83,4 @@ Python | Docker | Streamlit | Data Engineering
 ## 🪪 License
 This project is open-source.
 
-## 🧭 Next Steps
-- Test ticker autocomplete and live S&P 500 fetching
-- Finalize your Dockerfile
-- Test docker build and docker run
-- Push the project to GitHub
-- Optionally deploy via Streamlit Cloud or Docker Hub
+
